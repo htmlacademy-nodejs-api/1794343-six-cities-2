@@ -1,7 +1,7 @@
 # Личный проект «Шесть городов»
 
-* Студент: [Anna Korobkova](https://up.htmlacademy.ru/nodejs-api-individual/2/user/1794343).
-* Наставник: `Неизвестно`.
+- Студент: [Anna Korobkova](https://up.htmlacademy.ru/nodejs-api-individual/2/user/1794343).
+- Наставник: [Vladislav Poklonskiy](https://htmlacademy.ru/profile/id2210683).
 
 ---
 
